@@ -30,8 +30,8 @@ html, body {
 
 .logo-inicio {
     margin-right: 5px;
-    width: 3vw;
-    height: 3vw;
+    width: 10vw;
+    height: auto;
 }
 
 .logo {
