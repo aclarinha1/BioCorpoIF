@@ -131,7 +131,7 @@ html, body {
     }
 
     .logo-inicio {
-        width: 7vw;
-        height: 7vw;
+        width: 30vw;
+        height: auto;
     }
 }
