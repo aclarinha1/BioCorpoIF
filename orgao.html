@@ -61,7 +61,7 @@
         </div>
         <div class="resumo-item">
           <span class="resumo-icone">✦</span>
-          <p><strong>Resumo:</strong><br><span id="resumo-texto"></span></p>
+          <p><strong>Resumo:</strong><span id="resumo-texto"></span></p>
         </div>
       </aside>
 
@@ -84,7 +84,7 @@
 
       // Corrige os links para funcionar fora do index
       document.querySelector('a.link-menu[href="#"]').href = 'index.html';
-      document.querySelector('a.link-menu[href="#sistemas"]').href = 'explorar.html';
+      document.querySelector('a.link-menu[href="#sistemas"]').href = 'index.html#explorar';
       document.querySelector('a.link-menu[href="#secao-sobre"]').href = 'sobre.html';
     }
     carregarMenu();

@@ -158,6 +158,14 @@ export const sistemas = [
             "A medula óssea contribui para o transporte de oxigênio, a defesa imunológica e a coagulação por meio das células sanguíneas.",
             "Alimentação variada com cálcio e vitamina D, atividade física adequada e prevenção de acidentes ajudam a preservar a saúde dos ossos.",
         ],
+        estruturas: [
+            "Crânio",
+            "Coluna vertebral",
+            "Costelas e esterno",
+            "Ossos dos membros",
+            "Cinturas escapular e pélvica",
+            "Articulações, cartilagens e ligamentos"
+        ],
         imagem: "assets/sistemas_corpo/sistema esqueletico-corpo.jpg",
         icone: "assets/sistemas_logo/Sistema Esqueletico.png"
     },

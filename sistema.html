@@ -19,7 +19,7 @@
 
   <main class="pagina-sistema">
 
-    <a href="explorar.html" class="voltar-link">← Voltar para os sistemas</a>
+    <a href="index.html#explorar" class="voltar-link">← Voltar para os sistemas</a>
 
     <!-- Cabeçalho do sistema -->
     <div class="sistema-header">
@@ -62,11 +62,11 @@
         </div>
         <div class="resumo-item">
           <span class="resumo-icone">♧</span>
-          <p><strong>Função principal:</strong><br><span id="resumo-funcao"></span></p>
+          <p><strong>Função principal:</strong><span id="resumo-funcao"></span></p>
         </div>
         <div class="resumo-item">
           <span class="resumo-icone">✦</span>
-          <p><strong>Importância:</strong><br><span id="resumo-importancia"></span></p>
+          <p><strong>Importância:</strong><span id="resumo-importancia"></span></p>
         </div>
       </aside>
 
@@ -90,7 +90,7 @@
 
       // Corrige os links para funcionar fora do index
       document.querySelector('a.link-menu[href="#"]').href = 'index.html';
-      document.querySelector('a.link-menu[href="#sistemas"]').href = 'explorar.html';
+      document.querySelector('a.link-menu[href="#sistemas"]').href = 'index.html#explorar';
       document.querySelector('a.link-menu[href="#secao-sobre"]').href = 'sobre.html';
     }
     carregarMenu();
