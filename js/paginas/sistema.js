@@ -11,24 +11,26 @@ const sistemaId = params.get("id");
 let abaAtiva = "orgaos";
 
 // Elementos do HTML
-const elNome        = document.getElementById("sistema-nome");
-const elDescricao   = document.getElementById("sistema-descricao");
-const elIcone       = document.getElementById("sistema-icone");
-const elConteudo    = document.getElementById("conteudo-aba");
-const elImagem      = document.getElementById("sistema-imagem");
-const elResumoNome  = document.getElementById("resumo-nome");
-const elResumoOrgaos= document.getElementById("resumo-orgaos");
-const elResumoFuncao= document.getElementById("resumo-funcao");
-const elResumoImport= document.getElementById("resumo-importancia");
-const elResumoIcone = document.getElementById("resumo-icone");
+const elNome         = document.getElementById("sistema-nome");
+const elDescricao    = document.getElementById("sistema-descricao");
+const elIcone        = document.getElementById("sistema-icone");
+const elConteudo     = document.getElementById("conteudo-aba");
+const elImagem       = document.getElementById("sistema-imagem");
+const elResumoNome   = document.getElementById("resumo-nome");
+const elResumoOrgaos = document.getElementById("resumo-orgaos");
+const elResumoFuncao = document.getElementById("resumo-funcao");
+const elResumoImport = document.getElementById("resumo-importancia");
+const elResumoIcone  = document.getElementById("resumo-icone");
 
 function renderizarAba(sistema, orgaos) {
   if (abaAtiva === "orgaos") {
-    // Lista os órgãos como links para orgao.html
-    const itens = orgaos.map(o =>
-      `<li><a href="orgao.html?id=${o.id}">${o.nome}</a></li>`
-    ).join("");
-    elConteudo.innerHTML = `<h3>Principais órgãos</h3><ul>${itens}</ul>`;
+    // Sistemas sem órgãos cadastrados (ex.: esquelético) mostram as estruturas
+    const temOrgaos = orgaos.length > 0;
+    const itens = temOrgaos
+      ? orgaos.map(o => `<li><a href="orgao.html?id=${o.id}">${o.nome}</a></li>`)
+      : (sistema.estruturas ?? []).map(e => `<li>${e}</li>`);
+    const titulo = temOrgaos ? "Principais órgãos" : "Principais estruturas";
+    elConteudo.innerHTML = `<h3>${titulo}</h3><ul>${itens.join("")}</ul>`;
 
   } else {
     // Características, funções ou importância — todos são arrays
@@ -48,7 +50,7 @@ function renderizarPagina() {
 
   // Se o id não existir, redireciona
   if (!sistema) {
-    window.location.href = "explorar.html";
+    window.location.href = "index.html#explorar";
     return;
   }
 
@@ -59,9 +61,9 @@ function renderizarPagina() {
   elNome.textContent = sistema.nome;
   elDescricao.textContent = sistema.resumo;
   if (sistema.icone) {
-  elIcone.innerHTML = `<img src="${sistema.icone}" alt="${sistema.nome}" style="width:55px;height:55px;object-fit:contain;">`;
+    elIcone.innerHTML = `<img src="${sistema.icone}" alt="${sistema.nome}" style="width:55px;height:55px;object-fit:contain;">`;
   } else {
-  elIcone.textContent = "◉";  
+    elIcone.textContent = "◉";
   }
 
   // Preenche imagem (placeholder enquanto não tem)
@@ -72,13 +74,20 @@ function renderizarPagina() {
   }
 
   // Preenche resumo lateral
-  elResumoNome.textContent   = sistema.nome;
+  elResumoNome.textContent = sistema.nome;
   if (sistema.icone) {
-  elResumoIcone.innerHTML = `<img src="${sistema.icone}" alt="" style="width:28px;height:28px;object-fit:contain;">`;
+    elResumoIcone.innerHTML = `<img src="${sistema.icone}" alt="" style="width:28px;height:28px;object-fit:contain;">`;
   } else {
-  elResumoIcone.textContent = "◉";
+    elResumoIcone.textContent = "◉";
   }
-  elResumoOrgaos.textContent = orgaos.map(o => o.nome).join(", ") + ".";
+
+  // Órgãos ou, se o sistema não tiver órgãos, as estruturas principais
+  const temOrgaos = orgaos.length > 0;
+  const nomes = temOrgaos ? orgaos.map(o => o.nome) : (sistema.estruturas ?? []);
+  elResumoOrgaos.textContent = nomes.join(", ") + ".";
+  elResumoOrgaos.parentElement.querySelector("strong").textContent =
+    temOrgaos ? "Principais órgãos:" : "Principais estruturas:";
+
   elResumoFuncao.textContent = sistema.funcoes[0];
   elResumoImport.textContent = sistema.importancia[0];
 

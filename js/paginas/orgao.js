@@ -43,7 +43,7 @@ function renderizarPagina() {
 
   // Se o id não existir, redireciona
   if (!orgao) {
-    window.location.href = "explorar.html";
+    window.location.href = "index.html#explorar"
     return;
   }
 
