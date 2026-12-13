@@ -62,7 +62,7 @@ export const sistemas = [
         caracteristicas: [
             "É formado pelas vias aéreas superiores, vias aéreas inferiores e pelos pulmões.",
             "As vias aéreas incluem cavidades nasais, faringe, laringe, traqueia, brônquios e bronquíolos.",
-            "Os pulmões contém os alvéolos, pequenas bolsas cercadas por capilares sanguíneos onde ocorrem as trocas gasosas.",
+            "Os pulmões contêm os alvéolos, pequenas bolsas cercadas por capilares sanguíneos onde ocorrem as trocas gasosas.",
             "Conta com músculos essenciais, como o diafragma e os intercostais, para realizar os movimentos respiratórios."
         ],
         funcoes: [
@@ -140,7 +140,7 @@ export const sistemas = [
         caracteristicas: [
             "O esqueleto humano adulto geralmente possui 206 ossos, embora possa haver pequenas variações entre pessoas.",
             "Divide-se em esqueleto axial, que inclui crânio, coluna vertebral, costelas e esterno, e esqueleto apendicular, formado pelos membros e pelas cinturas escapular e pélvica.",
-            "Os ossos podem ser classificados, entre outros tipos, em longos, curtos, planos, irregulares e sesamóides.",
+            "Os ossos podem ser classificados, entre outros tipos, em longos, curtos, planos, irregulares e sesamoides.",
             "O tecido ósseo é vivo e passa continuamente por remodelação, com participação de células que formam e reabsorvem o osso.",
             "As articulações unem estruturas ósseas e variam em mobilidade; cartilagens e ligamentos ajudam a reduzir o atrito e a estabilizar essas uniões.",
         ],

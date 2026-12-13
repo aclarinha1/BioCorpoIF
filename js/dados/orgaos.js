@@ -327,7 +327,7 @@ export const orgaos = [
         "Quando alimentos, especialmente os ricos em gordura, chegam ao intestino delgado, a vesícula se contrai e libera bile pelos ductos biliares em direção ao duodeno.",
     ],
     importancia: "A bile ajuda a emulsificar as gorduras, dividindo-as em pequenas gotículas que facilitam a ação das enzimas digestivas. Isso favorece a digestão e a absorção de lipídios e de vitaminas lipossolúveis, como A, D, E e K.",
-    resumo: "A  vesícula biliar armazena e concentra a bile produzida pelo fígado e a libera no intestino delgado para auxiliar na digestão das gorduras.",
+    resumo: "A vesícula biliar armazena e concentra a bile produzida pelo fígado e a libera no intestino delgado para auxiliar na digestão das gorduras.",
     imagem: "assets/orgãos/vesicula biliar.avif",
 },
 
@@ -346,7 +346,7 @@ export const orgaos = [
         "Filtram o sangue, eliminam resíduos metabólicos pela urina e regulam a quantidade de água, sais minerais e outras substâncias no organismo.",
         "Participam do controle da pressão arterial, da produção de glóbulos vermelhos por meio da eritropoietina e da ativação da vitamina D.",
     ],
-    importancia: "Os rins mantêm o equilíbrio dos líquidos corporais e ajudam a controlar a composição química do sangue. Quando não funcionam adequadamente,resíduos e líquidos podem se acumular no organismo, prejudicando diferentes órgãos.",
+    importancia: "Os rins mantêm o equilíbrio dos líquidos corporais e ajudam a controlar a composição química do sangue. Quando não funcionam adequadamente, resíduos e líquidos podem se acumular no organismo, prejudicando diferentes órgãos.",
     resumo: "Os rins filtram o sangue, produzem a urina e regulam o equilíbrio de água, sais minerais e resíduos. Também participam de funções hormonais e da manutenção da pressão arterial.",
     imagem: "assets/orgãos/rins.webp",
 },
@@ -578,7 +578,7 @@ export const orgaos = [
     funcoes: [
         "Produz enzimas que auxiliam na digestão de proteínas, gorduras e carboidratos, além de bicarbonato, que ajuda a neutralizar a acidez do conteúdo vindo do estômago.",
         "Produz hormônios como a insulina, que ajuda a reduzir a glicose sanguínea.",
-        "Produz, o glucagon, que contribui para elevar a glicose quando necessário.",
+        "Produz o glucagon, que contribui para elevar a glicose quando necessário.",
         "E produz somatostatina, que participa da regulação das secreções hormonais."
     ],
     importancia: "O pâncreas permite o aproveitamento dos nutrientes e ajuda a manter os níveis de glicose no sangue adequados, garantindo energia para os tecidos. Alterações na produção ou na ação da insulina podem contribuir para o desenvolvimento do diabetes mellitus.",
@@ -630,7 +630,7 @@ export const orgaos = [
     caracteristicas: [
         "A pele reveste a superfície externa do corpo e é considerada o maior órgão humano em área.",
         "É formada principalmente por duas camadas: epiderme e derme.",
-        "O hipoderme fica abaixo da pele e contém tecido adiposo e conjuntivo.",
+        "A hipoderme fica abaixo da pele e contém tecido adiposo e conjuntivo.",
         "A pele também está associada a pelos, unhas e glândulas sudoríparas e sebáceas.",
         "Reveste praticamente toda a superfície corporal, formando uma barreira entre o organismo e o ambiente externo."
     ],
